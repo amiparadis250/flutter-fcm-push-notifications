@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850216769742",
+    "project_id": "lab6-cloud-messaging",
+    "storage_bucket": "lab6-cloud-messaging.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850216769742:android:901ba80076a1a8f88d189f",
+        "android_client_info": {
+          "package_name": "com.Paradis.lab6fcm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaPEBG7U7SlRxxbMNzuf1hBIJX6CVmlrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
